@@ -1,0 +1,5 @@
+{
+  "name": "AI Day Planner",
+  "description": "An intelligent day planner application that helps you organize your tasks, reminders, and activities. It uses AI to suggest efficient task groupings and includes a chatbot for productivity assistance.",
+  "requestFramePermissions": []
+}
